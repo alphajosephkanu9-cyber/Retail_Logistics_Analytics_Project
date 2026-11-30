@@ -45,6 +45,8 @@ Before analysis, the datasets are inspected and prepared to improve data consist
 * Reviewing shipment dates, delivery statuses, and return records for consistency.
 Original source data is preserved, while working copies are used where changes are required. This helps maintain data integrity and makes the preparation process easier to review.
 
+![Dashboard](Excel.png)
+
 ## Data Modeling & Table Relationships
 
 To support cross-functional analysis across retail sales, fulfillment logistics, product returns, and store targets, the dataset was structured into a multi-fact **galaxy (constellation) schema** in Power BI connecting **10 tables** (fact tables, dimension tables, and a central calendar table):
@@ -64,6 +66,8 @@ To support cross-functional analysis across retail sales, fulfillment logistics,
 * **Stores:** Connects via active **One-to-Many (`1:*`)** relationships to `Sales`, `SalesTargets`, and `Customers` (`StoreID`), enabling regional and branch-level performance comparisons.
 * **Warehouses & Carriers:** Connect via **One-to-Many (`1:*`)** relationships to `Shipments` (`WarehouseID` and `CarrierID`) to evaluate fulfillment capacity, carrier reliability, and shipping costs.
 
+  ![Dashboard](Rela.png)
+
 ### **Handling Ambiguity & Multi-Date Filtering**
 
 * **Single-Direction Filtering (`1:*`):** Dimension tables filter down into fact tables cleanly to prevent circular filter propagation across shared dimensions.
@@ -77,9 +81,13 @@ The Power BI report consists of four dashboards, each designed to answer a speci
 
 Provides a high-level summary of the business's overall performance. It brings together key indicators such as total revenue, gross profit, profit margin, order volume, average order value, and sales target achievement.The dashboard helps management quickly understand business performance, identify important trends, and see which areas require further investigation.
 
+![Dashboard](Exec.png)
+
 ## 2. Returns Analysis
 
 Focuses on understanding product returns and their impact on the business. It examines return quantities, refund amounts, return rates, product return patterns, and common reasons for returns.The objective is to identify products and patterns contributing most to returns and provide insights that can help reduce avoidable losses.
+
+![Dashboard](Retu.png)
 
 ## 3. Customers Analysis
 
@@ -88,6 +96,8 @@ Explores customer purchasing behaviour, customer segments, loyalty levels, and c
 ## 4. Shipping Analysis
 
 Evaluates the cost and efficiency of delivery operations. It focuses on shipping expenses, delivery times, late shipments, delivery status, shipping methods, and carrier performance.The dashboard helps identify expensive shipping operations, delivery delays, and differences in carrier performance, supporting better logistics and cost-management decisions.
+
+![Dashboard](Shipp.png)
 
 ## Business Recommendations
 The analysis can support practical decisions across several areas:
