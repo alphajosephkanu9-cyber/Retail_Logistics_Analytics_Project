@@ -93,6 +93,8 @@ Focuses on understanding product returns and their impact on the business. It ex
 
 Explores customer purchasing behaviour, customer segments, loyalty levels, and contribution to business performance. It examines customer activity, purchasing frequency, repeat customers, and customer value.This dashboard helps the business understand its customer base, identify valuable customers, and recognise opportunities to improve customer retention.
 
+![Dashboard](Cus.png)
+
 ## 4. Shipping Analysis
 
 Evaluates the cost and efficiency of delivery operations. It focuses on shipping expenses, delivery times, late shipments, delivery status, shipping methods, and carrier performance.The dashboard helps identify expensive shipping operations, delivery delays, and differences in carrier performance, supporting better logistics and cost-management decisions.
